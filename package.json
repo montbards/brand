@@ -1,0 +1,18 @@
+{
+  "name": "@montbards/brand",
+  "version": "0.1.0",
+  "description": "Montbards shared brand: tokens, wordmarks and icons",
+  "license": "UNLICENSED",
+  "type": "module",
+  "files": ["dist", "assets", "tokens.json"],
+  "exports": {
+    "./tokens.css": "./dist/tokens.css",
+    "./tokens-hsl.css": "./dist/tokens-hsl.css",
+    "./tokens.json": "./tokens.json",
+    "./assets/*": "./assets/*"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "prepare": "node scripts/build.mjs"
+  }
+}

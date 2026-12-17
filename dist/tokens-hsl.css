@@ -1,0 +1,24 @@
+/* Montbards brand tokens. Generated from tokens.json: do not edit. */
+:root {
+  --brand-surface: 45 33% 98%;
+  --brand-surface-alt: 38 31% 93%;
+  --brand-navy: 213 48% 16%;
+  --brand-navy-lift: 214 48% 21%;
+  --brand-scrim: 215 51% 12%;
+  --brand-ink-body: 217 21% 21%;
+  --brand-ink-muted: 217 11% 40%;
+  --brand-ink-inverse: 42 31% 94%;
+  --brand-ink-inverse-soft: 215 17% 80%;
+  --brand-ink-inverse-muted: 215 15% 71%;
+  --brand-gold: 39 46% 61%;
+  --brand-gold-ink: 38 42% 35%;
+  --brand-champagne: 40 47% 84%;
+  --brand-rule: 39 24% 86%;
+  --brand-rule-strong: 40 7% 51%;
+  --brand-cleared: 138 22% 39%;
+  --brand-pending: 39 79% 34%;
+  --brand-declined: 3 46% 42%;
+  --brand-font-serif: "Cormorant Garamond", Garamond, "Times New Roman", serif;
+  --brand-font-sans: "Source Sans 3", "Helvetica Neue", Arial, sans-serif;
+  --brand-radius: 4px;
+}
